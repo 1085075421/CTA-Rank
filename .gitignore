@@ -1,0 +1,7 @@
+# Keep this release code-only. Explicitly allow each tracked file.
+*
+!/.gitignore
+!/README.md
+!/cta_rank.py
+!/example.py
+!/test_cta_rank.py
